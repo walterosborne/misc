@@ -2,3 +2,4 @@
 /yes.env
 /YES_diagnostics*.xlsx
 !/templates/yes.env
+/YES*.xlsx
