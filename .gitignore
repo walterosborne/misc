@@ -1,0 +1,4 @@
+# Local YES configuration and diagnostic output
+/yes.env
+/YES_diagnostics*.xlsx
+!/templates/yes.env
