@@ -3,3 +3,4 @@
 /YES_diagnostics*.xlsx
 !/templates/yes.env
 /YES*.xlsx
+/old_report.xlsx
